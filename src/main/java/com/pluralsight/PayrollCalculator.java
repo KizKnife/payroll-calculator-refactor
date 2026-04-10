@@ -23,7 +23,7 @@ public class PayrollCalculator {
         statement(name, hoursWorked, payRate, grossPay);
 
         // Calculate overpay
-        statementOverpay(hoursWorked, payRate, grossPay);
+        statementOverpay(hoursWorked, payRate, grossPa);
     }
 
     // Name function
